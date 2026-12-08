@@ -2,7 +2,7 @@ import random
 import time
 
 ekipa = ["Damian", "Daniel", "Natalia", "Marzena", "Ala", "Maciej",
-         "Marek", "Bartek", "Oliwia"]
+         "Marek", "Bartek", "Oliwia", "Bartek2"]
 
 
 def losuj(pajace):
